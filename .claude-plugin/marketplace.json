@@ -176,7 +176,7 @@
         "source": "github",
         "repo": "shuji-bonji/pdf-read-skill"
       },
-      "version": "0.2.5",
+      "version": "0.2.6",
       "dependencies": [
         "pdf-reader-mcp"
       ],
