@@ -144,7 +144,7 @@
         "source": "github",
         "repo": "shuji-bonji/pdf-trust-skill"
       },
-      "version": "0.8.5",
+      "version": "0.9.0",
       "dependencies": [
         "pdf-verify-mcp"
       ],
