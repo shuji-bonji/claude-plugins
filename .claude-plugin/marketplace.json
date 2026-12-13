@@ -315,7 +315,7 @@
         "source": "github",
         "repo": "shuji-bonji/pdf-specialist-plugin"
       },
-      "version": "0.7.1",
+      "version": "0.7.2",
       "dependencies": [
         "pdf-trust",
         "pdf-publish",
