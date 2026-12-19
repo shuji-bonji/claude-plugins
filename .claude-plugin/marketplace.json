@@ -113,7 +113,7 @@
         "source": "github",
         "repo": "shuji-bonji/pdf-publish-skill"
       },
-      "version": "0.10.1",
+      "version": "0.10.2",
       "dependencies": [
         "pdf-writer-mcp"
       ],
@@ -144,7 +144,7 @@
         "source": "github",
         "repo": "shuji-bonji/pdf-trust-skill"
       },
-      "version": "0.10.0",
+      "version": "0.10.2",
       "dependencies": [
         "pdf-verify-mcp"
       ],
@@ -176,7 +176,7 @@
         "source": "github",
         "repo": "shuji-bonji/pdf-read-skill"
       },
-      "version": "0.3.1",
+      "version": "0.3.2",
       "dependencies": [
         "pdf-reader-mcp"
       ],
@@ -315,7 +315,7 @@
         "source": "github",
         "repo": "shuji-bonji/pdf-specialist-plugin"
       },
-      "version": "0.7.2",
+      "version": "0.8.0",
       "dependencies": [
         "pdf-trust",
         "pdf-publish",
