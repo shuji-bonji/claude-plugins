@@ -792,7 +792,7 @@
         "source": "github",
         "repo": "shuji-bonji/s1000d-publish-skill"
       },
-      "version": "0.12.0",
+      "version": "0.12.1",
       "dependencies": [
         "s1000d-writer-mcp",
         "s1000d-verify-mcp"
@@ -821,7 +821,7 @@
         "source": "github",
         "repo": "shuji-bonji/s1000d-review-skill"
       },
-      "version": "0.1.8",
+      "version": "0.1.9",
       "dependencies": [
         "s1000d-reader-mcp",
         "s1000d-verify-mcp"
